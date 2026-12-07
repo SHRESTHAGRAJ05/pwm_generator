@@ -1,0 +1,20 @@
+# Vivado & simulation build artifacts
+*.xpr
+*.os
+*.jou
+*.log
+*.pb
+*.wdb
+*.dcp
+*.srcs/
+*.sim/
+*.runs/
+*.cache/
+*.hw/
+*.ip_user_files/
+.Xil/
+xsim.dir/
+
+# OS files
+Thumbs.db
+.DS_Store
