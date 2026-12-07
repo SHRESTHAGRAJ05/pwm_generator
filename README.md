@@ -163,4 +163,4 @@ Through this mini-project, I gained practical experience in:
 
 **Project Category:** Digital Design | RTL Development | SystemVerilog | Functional Verification | FPGA Design
 
-*Week 1 – Mini-Project 1 of an ongoing RTL Design and Verification learning progression.*
+* Mini-Project 1 of an ongoing RTL Design and Verification learning progression.*
